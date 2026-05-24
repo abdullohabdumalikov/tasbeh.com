@@ -1,0 +1,127 @@
+header {
+  border-bottom: 2px solid #2c8b4c;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 10px 35px;
+  color: #fff;
+}
+
+.time {
+  font-size: 20px;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 25px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phone {
+  background-color: #1e2733;
+  height: 100vh;
+  width: 375px;
+  cursor: auto;
+}
+
+.click-counts {
+  background-image: url("https://avatars.mds.yandex.net/i?id=e3aa8835028230cdf2e47d6d45d8a06d89f5c80a-9100075-images-thumbs&n=13");
+  background-repeat: repeat;
+  background-size: 100px;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+  padding: 20px;
+}
+
+.click-counts div {
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ✅ Progress Border */
+.round {
+  position: relative;
+  width: 158px;
+  height: 158px;
+  border-radius: 50%;
+  border: 5px solid #2c8b4c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2c8b4c;
+  font-size: 25px;
+  font-weight: bold;
+  background: conic-gradient(green 0%, transparent 0%);
+  transition: background 0.2s linear;
+}
+
+.round span {
+  z-index: 5;
+}
+
+.click-counts img {
+  width: 150px;
+}
+
+main {
+  background-color: #1e2733;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 25px;
+  gap: 170px;
+}
+
+#btn {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-color: #2c8b4c;
+  border: 6px solid #1e2733;
+  outline: 4px solid #2c8b4c;
+  color: #fff;
+  font-size: 70px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.2s;
+}
+
+.icons i {
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.icons i:hover {
+  transform: scale(1.1);
+  color: #2c8b4c;
+}
+
+.animat-img {
+  animation: image 4s infinite alternate ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+@keyframes image {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
